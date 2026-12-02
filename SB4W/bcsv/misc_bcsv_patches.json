@@ -61,6 +61,38 @@
             ]
         }]
     },
+    "ObjectData/APGrandStar.arc": {
+        "APGrandStar/ActorInfo/InitActor.bcsv": [{
+            "action": "EditRow",
+            "query": [
+                {
+                    "key": "InitFunction",
+                    "value_str": "Model"
+                }
+            ],
+            "values": [
+                {
+                    "key": "Data",
+                    "value_str": "APGrandStar"
+                }
+            ]
+        }],
+        "APGrandStar/ActorInfo/InitActorDemo.bcsv": [{
+            "action": "EditRow",
+            "query": [
+                {
+                    "key": "InitFunction",
+                    "value_str": "Model"
+                }
+            ],
+            "values": [
+                {
+                    "key": "Data",
+                    "value_str": "APGrandStar"
+                }
+            ]
+        }]
+    },
     "ObjectData/SystemDataTable.arc": {
         "SystemDataTable/HeapSizeExcept.bcsv": [{
             "action": "EditRow",

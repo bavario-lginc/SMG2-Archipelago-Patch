@@ -46,11 +46,51 @@
         "external_path": "ObjectData/APStar/PowerStarColor.brk"
     }, {
         "action": "RemoveFile",
+        "path_in_arc": "APStar/PowerStarColor.btp"
+    }, {
+        "action": "AddFile",
+        "path_in_arc": "APStar/PowerStarColor.btp",
+        "external_path": "ObjectData/APStar/PowerStarColor.btp"
+    }, {
+        "action": "RemoveFile",
         "path_in_arc": "APStar/PowerStarColor.bva"
     }, {
         "action": "AddFile",
         "path_in_arc": "APStar/PowerStarColor.bva",
         "external_path": "ObjectData/APStar/PowerStarColor.bva"
+    }],
+    "ObjectData/APGrandStar.arc": [{
+        "action": "CreateFromGame",
+        "root_name": "APGrandStar",
+        "game_path": "ObjectData/GrandStar.arc"
+    }, {
+        "action": "RemoveFile",
+        "path_in_arc": "APGrandStar/GrandStar.bdl"
+    }, {
+        "action": "AddFile",
+        "path_in_arc": "APGrandStar/APGrandStar.bmd",
+        "external_path": "ObjectData/APGrandStar/APGrandStar.bmd"
+    }, {
+        "action": "RemoveFile",
+        "path_in_arc": "APGrandStar/EpilogueBCut02Move01.brk"
+    }, {
+        "action": "AddFile",
+        "path_in_arc": "APGrandStar/EpilogueBCut02Move01.brk",
+        "external_path": "ObjectData/APGrandStar/EpilogueBCut02Move01.brk"
+    }, {
+        "action": "RemoveFile",
+        "path_in_arc": "APGrandStar/GrandStarColors.brk"
+    }, {
+        "action": "AddFile",
+        "path_in_arc": "APGrandStar/GrandStarColors.brk",
+        "external_path": "ObjectData/APGrandStar/GrandStarColors.brk"
+    }, {
+        "action": "RemoveFile",
+        "path_in_arc": "APGrandStar/Recover.brk"
+    }, {
+        "action": "AddFile",
+        "path_in_arc": "APGrandStar/Recover.brk",
+        "external_path": "ObjectData/APGrandStar/Recover.brk"
     }],
     "ObjectData/KinokoOneUp.arc": [{
         "action": "CreateFromGame",
