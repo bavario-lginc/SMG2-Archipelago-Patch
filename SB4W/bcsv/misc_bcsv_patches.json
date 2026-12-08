@@ -108,6 +108,118 @@
                     "value_int": 11600000
                 }
             ]
+        }, {
+            "action": "EditRow",
+            "query": [
+                {
+                    "key": "GalaxyName",
+                    "value_str": "WorldMap01Galaxy"
+                }
+            ],
+            "values": [
+                {
+                    "key": "FileCacheSize",
+                    "value_int": 11485760
+                }
+            ]
+        }, {
+            "action": "EditRow",
+            "query": [
+                {
+                    "key": "GalaxyName",
+                    "value_str": "WorldMap02Galaxy"
+                }
+            ],
+            "values": [
+                {
+                    "key": "FileCacheSize",
+                    "value_int": 11485760
+                }
+            ]
+        }, {
+            "action": "EditRow",
+            "query": [
+                {
+                    "key": "GalaxyName",
+                    "value_str": "WorldMap03Galaxy"
+                }
+            ],
+            "values": [
+                {
+                    "key": "FileCacheSize",
+                    "value_int": 11485760
+                }
+            ]
+        }, {
+            "action": "EditRow",
+            "query": [
+                {
+                    "key": "GalaxyName",
+                    "value_str": "WorldMap04Galaxy"
+                }
+            ],
+            "values": [
+                {
+                    "key": "FileCacheSize",
+                    "value_int": 11485760
+                }
+            ]
+        }, {
+            "action": "EditRow",
+            "query": [
+                {
+                    "key": "GalaxyName",
+                    "value_str": "WorldMap05Galaxy"
+                }
+            ],
+            "values": [
+                {
+                    "key": "FileCacheSize",
+                    "value_int": 11485760
+                }
+            ]
+        }, {
+            "action": "EditRow",
+            "query": [
+                {
+                    "key": "GalaxyName",
+                    "value_str": "WorldMap06Galaxy"
+                }
+            ],
+            "values": [
+                {
+                    "key": "FileCacheSize",
+                    "value_int": 11485760
+                }
+            ]
+        }, {
+            "action": "EditRow",
+            "query": [
+                {
+                    "key": "GalaxyName",
+                    "value_str": "WorldMap07Galaxy"
+                }
+            ],
+            "values": [
+                {
+                    "key": "FileCacheSize",
+                    "value_int": 11485760
+                }
+            ]
+        }, {
+            "action": "EditRow",
+            "query": [
+                {
+                    "key": "GalaxyName",
+                    "value_str": "WorldMap08Galaxy"
+                }
+            ],
+            "values": [
+                {
+                    "key": "FileCacheSize",
+                    "value_int": 11485760
+                }
+            ]
         }]
     },
     "ObjectData/WorldMap01.arc": {

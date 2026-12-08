@@ -108,6 +108,10 @@
         "path_in_arc": "KinokoOneUp/KinokoOneUpColors.brk",
         "external_path": "ObjectData/KinokoOneUp/KinokoOneUpColors.brk"
     }],
+    "ObjectData/LiftFlower.arc": [{
+        "action": "RemoveFile",
+        "path_in_arc": "LiftFlower/ActorInfo/InitSensor.bcsv"
+    }],
     "ObjectData/TicoCoin.arc": [{
         "action": "CreateFromGame",
         "root_name": "TicoCoin",

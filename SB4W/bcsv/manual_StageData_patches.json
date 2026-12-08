@@ -24,6 +24,18 @@
                 }, {
                     "key": "scale_z",
                     "value_float": 2.1
+                }, {
+                    "key": "SW_APPEAR",
+                    "value_int": -1
+                }, {
+                    "key": "SW_A",
+                    "value_int": -1
+                }, {
+                    "key": "SW_B",
+                    "value_int": -1
+                }, {
+                    "key": "SW_AWAKE",
+                    "value_int": -1
                 }
             ]
         }, {
@@ -50,6 +62,244 @@
                 }, {
                     "key": "scale_z",
                     "value_float": 2.1
+                }, {
+                    "key": "SW_APPEAR",
+                    "value_int": -1
+                }, {
+                    "key": "SW_A",
+                    "value_int": -1
+                }, {
+                    "key": "SW_B",
+                    "value_int": -1
+                }, {
+                    "key": "SW_AWAKE",
+                    "value_int": -1
+                }
+            ]
+        }],
+        "Stage/jmp/Placement/Common/ObjInfo": [{
+            "action": "AddRow",
+            "values": [
+                {
+                    "key": "name",
+                    "value_str": "NoRecoveryObj"
+                }, {
+                    "key": "Obj_arg0",
+                    "value_int": 6
+                }, {
+                    "key": "ShapeModelNo",
+                    "value_int": -1
+                }, {
+                    "key": "CommonPath_ID",
+                    "value_int": -1
+                }, {
+                    "key": "MapParts_ID",
+                    "value_int": -1
+                }, {
+                    "key": "Obj_ID",
+                    "value_int": -1
+                }, {
+                    "key": "GeneratorID",
+                    "value_int": -1
+                }, {
+                    "key": "CameraSetId",
+                    "value_int": -1
+                }
+            ]
+        }]
+    },
+    "StageData/Cloud2DPlanetZone/Cloud2DPlanetZoneMap.arc": {
+        "Stage/jmp/Placement/Common/AreaObjInfo": [{
+            "action": "AddRow",
+            "values": [
+                {
+                    "key": "name",
+                    "value_str": "NoRecoveryUpdateArea"
+                }, {
+                    "key": "pos_x",
+                    "value_float": 10444.0
+                }, {
+                    "key": "pos_y",
+                    "value_float": 2500.0
+                }, {
+                    "key": "pos_z",
+                    "value_float": 403.0
+                }, {
+                    "key": "scale_x",
+                    "value_float": 9.0
+                }, {
+                    "key": "scale_y",
+                    "value_float": 6.0
+                }, {
+                    "key": "scale_z",
+                    "value_float": 2.0
+                }, {
+                    "key": "SW_APPEAR",
+                    "value_int": -1
+                }, {
+                    "key": "SW_A",
+                    "value_int": -1
+                }, {
+                    "key": "SW_B",
+                    "value_int": -1
+                }, {
+                    "key": "SW_AWAKE",
+                    "value_int": -1
+                }
+            ]
+        }]
+    },
+    "StageData/DashYoshiMoveClimbZone/DashYoshiMoveClimbZoneMap.arc": {
+        "Stage/jmp/Placement/Common/AreaObjInfo": [{
+            "action": "AddRow",
+            "values": [
+                {
+                    "key": "name",
+                    "value_str": "NoRecoveryUpdateArea"
+                }, {
+                    "key": "pos_x",
+                    "value_float": 12065.0
+                }, {
+                    "key": "pos_y",
+                    "value_float": 1000.0
+                }, {
+                    "key": "pos_z",
+                    "value_float": -2000.0
+                }, {
+                    "key": "scale_x",
+                    "value_float": 7.0
+                }, {
+                    "key": "scale_y",
+                    "value_float": 10.0
+                }, {
+                    "key": "scale_z",
+                    "value_float": 2.0
+                }, {
+                    "key": "SW_APPEAR",
+                    "value_int": -1
+                }, {
+                    "key": "SW_A",
+                    "value_int": -1
+                }, {
+                    "key": "SW_B",
+                    "value_int": -1
+                }, {
+                    "key": "SW_AWAKE",
+                    "value_int": -1
+                }
+            ]
+        }]
+    },
+    "StageData/GhostConveyorGalaxy/GhostConveyorGalaxyMap.arc": {
+        "Stage/jmp/Placement/Common/ObjInfo": [{
+            "action": "AddRow",
+            "values": [
+                {
+                    "key": "name",
+                    "value_str": "NoRecoveryObj"
+                }, {
+                    "key": "Obj_arg0",
+                    "value_int": 6
+                }, {
+                    "key": "ShapeModelNo",
+                    "value_int": -1
+                }, {
+                    "key": "CommonPath_ID",
+                    "value_int": -1
+                }, {
+                    "key": "MapParts_ID",
+                    "value_int": -1
+                }, {
+                    "key": "Obj_ID",
+                    "value_int": -1
+                }, {
+                    "key": "GeneratorID",
+                    "value_int": -1
+                }, {
+                    "key": "CameraSetId",
+                    "value_int": -1
+                }
+            ]
+        }]
+    },
+    "StageData/HomeCenterGalaxy/HomeCenterGalaxyMap.arc": {
+        "Stage/jmp/Placement/Common/ObjInfo": [{
+            "action": "AddRow",
+            "values": [
+                {
+                    "key": "name",
+                    "value_str": "RecoveryPos"
+                }, {
+                    "key": "pos_x",
+                    "value_float": 5779.0
+                }, {
+                    "key": "pos_y",
+                    "value_float": 7717.0
+                }, {
+                    "key": "pos_z",
+                    "value_float": 30268.0
+                }, {
+                    "key": "Obj_arg0",
+                    "value_int": 6
+                }, {
+                    "key": "ShapeModelNo",
+                    "value_int": -1
+                }, {
+                    "key": "CommonPath_ID",
+                    "value_int": -1
+                }, {
+                    "key": "MapParts_ID",
+                    "value_int": -1
+                }, {
+                    "key": "Obj_ID",
+                    "value_int": -1
+                }, {
+                    "key": "GeneratorID",
+                    "value_int": -1
+                }, {
+                    "key": "CameraSetId",
+                    "value_int": -1
+                }
+            ]
+        }]
+    },
+    "StageData/RoundBlockPlanetZone/RoundBlockPlanetZoneMap.arc": {
+        "Stage/jmp/Placement/Common/ObjInfo": [{
+            "action": "AddRow",
+            "values": [
+                {
+                    "key": "name",
+                    "value_str": "RecoveryPos"
+                }, {
+                    "key": "pos_x",
+                    "value_float": -3697.0
+                }, {
+                    "key": "pos_y",
+                    "value_float": 1300.0
+                }, {
+                    "key": "pos_z",
+                    "value_float": 1310.0
+                }, {
+                    "key": "Obj_arg0",
+                    "value_int": 4
+                }, {
+                    "key": "ShapeModelNo",
+                    "value_int": -1
+                }, {
+                    "key": "CommonPath_ID",
+                    "value_int": -1
+                }, {
+                    "key": "MapParts_ID",
+                    "value_int": -1
+                }, {
+                    "key": "Obj_ID",
+                    "value_int": -1
+                }, {
+                    "key": "GeneratorID",
+                    "value_int": -1
+                }, {
+                    "key": "CameraSetId",
+                    "value_int": -1
                 }
             ]
         }]
@@ -79,6 +329,173 @@
                 }, {
                     "key": "scale_z",
                     "value_float": 25.0
+                }
+            ]
+        }]
+    },
+    "StageData/KoopaJrLv2Galaxy/KoopaJrLv2GalaxyMap.arc": {
+        "Stage/jmp/Placement/Common/AreaObjInfo": [{
+            "action": "AddRow",
+            "values": [
+                {
+                    "key": "name",
+                    "value_str": "NoRecoveryUpdateArea"
+                }, {
+                    "key": "pos_x",
+                    "value_float": -37000.0
+                }, {
+                    "key": "pos_y",
+                    "value_float": -200.0
+                }, {
+                    "key": "pos_z",
+                    "value_float": 0.0
+                }, {
+                    "key": "scale_x",
+                    "value_float": 7.5
+                }, {
+                    "key": "scale_y",
+                    "value_float": 1.0
+                }, {
+                    "key": "scale_z",
+                    "value_float": 1.5
+                }, {
+                    "key": "SW_APPEAR",
+                    "value_int": -1
+                }, {
+                    "key": "SW_A",
+                    "value_int": -1
+                }, {
+                    "key": "SW_B",
+                    "value_int": -1
+                }, {
+                    "key": "SW_AWAKE",
+                    "value_int": -1
+                }
+            ]
+        }, {
+            "action": "AddRow",
+            "values": [
+                {
+                    "key": "name",
+                    "value_str": "NoRecoveryUpdateArea"
+                }, {
+                    "key": "pos_x",
+                    "value_float": -33850.0
+                }, {
+                    "key": "pos_y",
+                    "value_float": -900.0
+                }, {
+                    "key": "pos_z",
+                    "value_float": -5500.0
+                }, {
+                    "key": "dir_x",
+                    "value_float": 0.0
+                }, {
+                    "key": "dir_y",
+                    "value_float": 90.0
+                }, {
+                    "key": "dir_z",
+                    "value_float": 0.0
+                }, {
+                    "key": "scale_x",
+                    "value_float": 13.0
+                }, {
+                    "key": "scale_y",
+                    "value_float": 2.0
+                }, {
+                    "key": "scale_z",
+                    "value_float": 1.25
+                }, {
+                    "key": "SW_APPEAR",
+                    "value_int": -1
+                }, {
+                    "key": "SW_A",
+                    "value_int": -1
+                }, {
+                    "key": "SW_B",
+                    "value_int": -1
+                }, {
+                    "key": "SW_AWAKE",
+                    "value_int": -1
+                }
+            ]
+        }, {
+            "action": "AddRow",
+            "values": [
+                {
+                    "key": "name",
+                    "value_str": "NoRecoveryUpdateArea"
+                }, {
+                    "key": "pos_x",
+                    "value_float": -16650.0
+                }, {
+                    "key": "pos_y",
+                    "value_float": -900.0
+                }, {
+                    "key": "pos_z",
+                    "value_float": -12000.0
+                }, {
+                    "key": "scale_x",
+                    "value_float": 21.0
+                }, {
+                    "key": "scale_y",
+                    "value_float": 3.0
+                }, {
+                    "key": "scale_z",
+                    "value_float": 1.25
+                }, {
+                    "key": "SW_APPEAR",
+                    "value_int": -1
+                }, {
+                    "key": "SW_A",
+                    "value_int": -1
+                }, {
+                    "key": "SW_B",
+                    "value_int": -1
+                }, {
+                    "key": "SW_AWAKE",
+                    "value_int": -1
+                }
+            ]
+        }]
+    },
+    "StageData/MagmaBoatPlanetZone/MagmaBoatPlanetZoneMap.arc": {
+        "Stage/jmp/Placement/Common/AreaObjInfo": [{
+            "action": "AddRow",
+            "values": [
+                {
+                    "key": "name",
+                    "value_str": "NoRecoveryUpdateArea"
+                }, {
+                    "key": "pos_x",
+                    "value_float": 0.0
+                }, {
+                    "key": "pos_y",
+                    "value_float": -1500.0
+                }, {
+                    "key": "pos_z",
+                    "value_float": -5600.0
+                }, {
+                    "key": "scale_x",
+                    "value_float": 3.0
+                }, {
+                    "key": "scale_y",
+                    "value_float": 3.0
+                }, {
+                    "key": "scale_z",
+                    "value_float": 3.0
+                }, {
+                    "key": "SW_APPEAR",
+                    "value_int": -1
+                }, {
+                    "key": "SW_A",
+                    "value_int": -1
+                }, {
+                    "key": "SW_B",
+                    "value_int": -1
+                }, {
+                    "key": "SW_AWAKE",
+                    "value_int": -1
                 }
             ]
         }]
@@ -326,7 +743,7 @@
                     "value_float": 0.0
                 }, {
                     "key": "pos_z",
-                    "value_float": -6100.0
+                    "value_float": -6250.0
                 }, {
                     "key": "dir_x",
                     "value_float": 90.0
@@ -341,10 +758,245 @@
                     "value_float": 5.0
                 }, {
                     "key": "scale_y",
-                    "value_float": 1.5
+                    "value_float": 2.0
                 }, {
                     "key": "scale_z",
                     "value_float": 1.0
+                }, {
+                    "key": "AreaShapeNo",
+                    "value_int": 3
+                }, {
+                    "key": "SW_APPEAR",
+                    "value_int": -1
+                }, {
+                    "key": "SW_A",
+                    "value_int": -1
+                }, {
+                    "key": "SW_B",
+                    "value_int": -1
+                }, {
+                    "key": "SW_AWAKE",
+                    "value_int": -1
+                }
+            ]
+        }],
+        "Stage/jmp/Placement/Common/ObjInfo": [{
+            "action": "AddRow",
+            "values": [
+                {
+                    "key": "name",
+                    "value_str": "RecoveryPos"
+                }, {
+                    "key": "pos_x",
+                    "value_float": -400.0
+                }, {
+                    "key": "pos_y",
+                    "value_float": 2220.0
+                }, {
+                    "key": "pos_z",
+                    "value_float": -10575.0
+                }, {
+                    "key": "Obj_arg0",
+                    "value_int": 4
+                }, {
+                    "key": "ShapeModelNo",
+                    "value_int": -1
+                }, {
+                    "key": "CommonPath_ID",
+                    "value_int": -1
+                }, {
+                    "key": "MapParts_ID",
+                    "value_int": -1
+                }, {
+                    "key": "Obj_ID",
+                    "value_int": -1
+                }, {
+                    "key": "GeneratorID",
+                    "value_int": -1
+                }, {
+                    "key": "CameraSetId",
+                    "value_int": -1
+                }
+            ]
+        }]
+    },
+    "StageData/QuicksandGalaxy/QuicksandGalaxyMap.arc": {
+        "Stage/jmp/Placement/Common/ObjInfo": [{
+            "action": "AddRow",
+            "values": [
+                {
+                    "key": "name",
+                    "value_str": "NoRecoveryObj"
+                }, {
+                    "key": "Obj_arg0",
+                    "value_int": 5
+                }, {
+                    "key": "ShapeModelNo",
+                    "value_int": -1
+                }, {
+                    "key": "CommonPath_ID",
+                    "value_int": -1
+                }, {
+                    "key": "MapParts_ID",
+                    "value_int": -1
+                }, {
+                    "key": "Obj_ID",
+                    "value_int": -1
+                }, {
+                    "key": "GeneratorID",
+                    "value_int": -1
+                }, {
+                    "key": "CameraSetId",
+                    "value_int": -1
+                }
+            ]
+        }, {
+            "action": "AddRow",
+            "values": [
+                {
+                    "key": "name",
+                    "value_str": "NoRecoveryObj"
+                }, {
+                    "key": "Obj_arg0",
+                    "value_int": 6
+                }, {
+                    "key": "ShapeModelNo",
+                    "value_int": -1
+                }, {
+                    "key": "CommonPath_ID",
+                    "value_int": -1
+                }, {
+                    "key": "MapParts_ID",
+                    "value_int": -1
+                }, {
+                    "key": "Obj_ID",
+                    "value_int": -1
+                }, {
+                    "key": "GeneratorID",
+                    "value_int": -1
+                }, {
+                    "key": "CameraSetId",
+                    "value_int": -1
+                }
+            ]
+        }]
+    },
+    "StageData/RollingDrumPlanetZone/RollingDrumPlanetZoneMap.arc": {
+        "Stage/jmp/Placement/Common/AreaObjInfo": [{
+            "action": "AddRow",
+            "values": [
+                {
+                    "key": "name",
+                    "value_str": "NoRecoveryUpdateArea"
+                }, {
+                    "key": "pos_x",
+                    "value_float": 4505.0
+                }, {
+                    "key": "pos_y",
+                    "value_float": -500.0
+                }, {
+                    "key": "pos_z",
+                    "value_float": 570.0
+                }, {
+                    "key": "scale_x",
+                    "value_float": 1.0
+                }, {
+                    "key": "scale_y",
+                    "value_float": 6.0
+                }, {
+                    "key": "scale_z",
+                    "value_float": 9.0
+                }, {
+                    "key": "SW_APPEAR",
+                    "value_int": -1
+                }, {
+                    "key": "SW_A",
+                    "value_int": -1
+                }, {
+                    "key": "SW_B",
+                    "value_int": -1
+                }, {
+                    "key": "SW_AWAKE",
+                    "value_int": -1
+                }
+            ]
+        }, {
+            "action": "AddRow",
+            "values": [
+                {
+                    "key": "name",
+                    "value_str": "NoRecoveryUpdateArea"
+                }, {
+                    "key": "pos_x",
+                    "value_float": 2000.0
+                }, {
+                    "key": "pos_y",
+                    "value_float": 7810.0
+                }, {
+                    "key": "pos_z",
+                    "value_float": -2459.0
+                }, {
+                    "key": "scale_x",
+                    "value_float": 8.0
+                }, {
+                    "key": "scale_y",
+                    "value_float": 3.0
+                }, {
+                    "key": "scale_z",
+                    "value_float": 1.25
+                }, {
+                    "key": "SW_APPEAR",
+                    "value_int": -1
+                }, {
+                    "key": "SW_A",
+                    "value_int": -1
+                }, {
+                    "key": "SW_B",
+                    "value_int": -1
+                }, {
+                    "key": "SW_AWAKE",
+                    "value_int": -1
+                }
+            ]
+        }]
+    },
+    "StageData/TeresaLabyrinthGalaxy/TeresaLabyrinthGalaxyMap.arc": {
+        "Stage/jmp/Placement/Common/ObjInfo": [{
+            "action": "AddRow",
+            "values": [
+                {
+                    "key": "name",
+                    "value_str": "RecoveryPos"
+                }, {
+                    "key": "pos_x",
+                    "value_float": 30635.0
+                }, {
+                    "key": "pos_y",
+                    "value_float": 1865.0
+                }, {
+                    "key": "pos_z",
+                    "value_float": -4388.0
+                }, {
+                    "key": "Obj_arg0",
+                    "value_int": 5
+                }, {
+                    "key": "ShapeModelNo",
+                    "value_int": -1
+                }, {
+                    "key": "CommonPath_ID",
+                    "value_int": -1
+                }, {
+                    "key": "MapParts_ID",
+                    "value_int": -1
+                }, {
+                    "key": "Obj_ID",
+                    "value_int": -1
+                }, {
+                    "key": "GeneratorID",
+                    "value_int": -1
+                }, {
+                    "key": "CameraSetId",
+                    "value_int": -1
                 }
             ]
         }]
@@ -374,6 +1026,50 @@
                 }, {
                     "key": "scale_z",
                     "value_float": 1.0
+                }, {
+                    "key": "SW_APPEAR",
+                    "value_int": -1
+                }, {
+                    "key": "SW_A",
+                    "value_int": -1
+                }, {
+                    "key": "SW_B",
+                    "value_int": -1
+                }, {
+                    "key": "SW_AWAKE",
+                    "value_int": -1
+                }
+            ]
+        }]
+    },
+    "StageData/TwisterTowerGalaxy/TwisterTowerGalaxyMap.arc": {
+        "Stage/jmp/Placement/Common/ObjInfo": [{
+            "action": "AddRow",
+            "values": [
+                {
+                    "key": "name",
+                    "value_str": "NoRecoveryObj"
+                }, {
+                    "key": "Obj_arg0",
+                    "value_int": 4
+                }, {
+                    "key": "ShapeModelNo",
+                    "value_int": -1
+                }, {
+                    "key": "CommonPath_ID",
+                    "value_int": -1
+                }, {
+                    "key": "MapParts_ID",
+                    "value_int": -1
+                }, {
+                    "key": "Obj_ID",
+                    "value_int": -1
+                }, {
+                    "key": "GeneratorID",
+                    "value_int": -1
+                }, {
+                    "key": "CameraSetId",
+                    "value_int": -1
                 }
             ]
         }]
