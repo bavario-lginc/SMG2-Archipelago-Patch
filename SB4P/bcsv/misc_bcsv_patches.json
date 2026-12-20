@@ -220,6 +220,43 @@
                     "value_int": 11485760
                 }
             ]
+        }],
+        "SystemDataTable/MarioFaceShipEventDataTable.bcsv": [{
+            "action": "EditRow",
+            "query": [
+                {
+                    "key": "EventNo",
+                    "value_int": 400
+                }
+            ],
+            "values": [
+                {
+                    "key": "FlagType",
+                    "value_str": "スター数"
+                },
+                {
+                    "key": "PowerStarNum",
+                    "value_int": 15
+                }
+            ]
+        }, {
+            "action": "EditRow",
+            "query": [
+                {
+                    "key": "EventNo",
+                    "value_int": 601
+                }
+            ],
+            "values": [
+                {
+                    "key": "FlagType",
+                    "value_str": "スター数"
+                },
+                {
+                    "key": "PowerStarNum",
+                    "value_int": 40
+                }
+            ]
         }]
     },
     "ObjectData/WorldMap01.arc": {
