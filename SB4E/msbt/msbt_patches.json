@@ -31,6 +31,13 @@
             "sound_id": 156
         }]
     },
+    "LayoutMessage.arc": {
+        "Layout_PressStart.msbt": [{
+            "action": "edit_message",
+            "label": "PressStart_PressAB",
+            "text_file": "HHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHHH.txt"
+        }]
+    },
     "MuimuiScoreLv1PlanetZone.arc": {
         "MuimuiScoreLv1PlanetZone.msbt": [{
             "action": "add_message",
