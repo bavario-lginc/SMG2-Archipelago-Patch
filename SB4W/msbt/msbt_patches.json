@@ -83,6 +83,11 @@
             "action": "add_message",
             "label": "ScenarioName_Lock",
             "text_file": "Lock.txt"
+        }],
+        "GuideLine.msbt": [{
+            "action": "add_message",
+            "label": "NETERR_0",
+            "text_file": "ArchipelaGalaxy Reconnect Error.txt"
         }]
     }
 }

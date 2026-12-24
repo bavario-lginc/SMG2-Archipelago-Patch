@@ -1,0 +1,3 @@
+Connection to the ArchipelaGalaxy
+client has been lost.
+Please reconnect.
