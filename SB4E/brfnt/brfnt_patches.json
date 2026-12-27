@@ -14,12 +14,42 @@
                     "LeftSpacing": -1,
                     "GlyphWidth": 34,
                     "CharacterWidth": 30
+                },
+                "86": {
+                    "LeftSpacing": -1,
+                    "GlyphWidth": 34,
+                    "CharacterWidth": 30
+                },
+                "87": {
+                    "LeftSpacing": -1,
+                    "GlyphWidth": 34,
+                    "CharacterWidth": 30
+                },
+                "88": {
+                    "LeftSpacing": -1,
+                    "GlyphWidth": 34,
+                    "CharacterWidth": 30
+                },
+                "89": {
+                    "LeftSpacing": -1,
+                    "GlyphWidth": 34,
+                    "CharacterWidth": 30
+                },
+                "90": {
+                    "LeftSpacing": -1,
+                    "GlyphWidth": 34,
+                    "CharacterWidth": 30
                 }
             },
             "cmap_index": 0,
             "cmap_entries": {
                 "136": 84,
-                "137": 85
+                "137": 85,
+                "138": 86,
+                "139": 87,
+                "140": 88,
+                "141": 89,
+                "142": 90
             }
         }]
     }

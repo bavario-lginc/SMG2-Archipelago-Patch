@@ -190,6 +190,60 @@
             ]
         }]
     },
+    "StageData/EarthenPipeRoomBZone/EarthenPipeRoomBZoneMap.arc": {
+        "Stage/jmp/Placement/Common/ObjInfo": [{
+            "action": "EditRow",
+            "query": [
+                {
+                    "key": "name",
+                    "value_str": "TreasureBoxKinokoOneUp"
+                }, {
+                    "key": "l_id",
+                    "value_int": 141
+                }
+            ],
+            "values": [
+                {
+                    "key": "Obj_arg1",
+                    "value_int": 247
+                }
+            ]
+        }, {
+            "action": "EditRow",
+            "query": [
+                {
+                    "key": "name",
+                    "value_str": "TreasureBoxKinokoOneUp"
+                }, {
+                    "key": "l_id",
+                    "value_int": 133
+                }
+            ],
+            "values": [
+                {
+                    "key": "Obj_arg1",
+                    "value_int": 246
+                }
+            ]
+        }, {
+            "action": "EditRow",
+            "query": [
+                {
+                    "key": "name",
+                    "value_str": "TreasureBoxKinokoOneUp"
+                }, {
+                    "key": "l_id",
+                    "value_int": 127
+                }
+            ],
+            "values": [
+                {
+                    "key": "Obj_arg1",
+                    "value_int": 245
+                }
+            ]
+        }]
+    },
     "StageData/GhostConveyorGalaxy/GhostConveyorGalaxyMap.arc": {
         "Stage/jmp/Placement/Common/ObjInfo": [{
             "action": "AddRow",
@@ -218,6 +272,26 @@
                 }, {
                     "key": "CameraSetId",
                     "value_int": -1
+                }
+            ]
+        }]
+    },
+    "StageData/HoleSphere3Zone/HoleSphere3ZoneMap.arc": {
+        "Stage/jmp/Placement/LayerP/ObjInfo": [{
+            "action": "EditRow",
+            "query": [
+                {
+                    "key": "name",
+                    "value_str": "TreasureBoxKinokoOneUp"
+                }, {
+                    "key": "l_id",
+                    "value_int": 190
+                }
+            ],
+            "values": [
+                {
+                    "key": "Obj_arg1",
+                    "value_int": 244
                 }
             ]
         }]
@@ -259,6 +333,26 @@
                 }, {
                     "key": "CameraSetId",
                     "value_int": -1
+                }
+            ]
+        }]
+    },
+    "StageData/LavaBallSlicesPlanetZone/LavaBallSlicesPlanetZoneMap.arc": {
+        "Stage/jmp/Placement/LayerA/ObjInfo": [{
+            "action": "EditRow",
+            "query": [
+                {
+                    "key": "name",
+                    "value_str": "TreasureBoxKinokoOneUp"
+                }, {
+                    "key": "l_id",
+                    "value_int": 30
+                }
+            ],
+            "values": [
+                {
+                    "key": "Obj_arg1",
+                    "value_int": 243
                 }
             ]
         }]
@@ -728,6 +822,27 @@
             ]
         }]
     },
+    "StageData/SurvivalKaninaZone/SurvivalKaninaZone.arc": {
+        "Stage/jmp/Placement/Common/ObjInfo": [{
+            "action": "EditRow",
+            "query": [
+                {
+                    "key": "name",
+                    "value_str": "Kanina"
+                },
+                {
+                    "key": "l_id",
+                    "value_int": 5
+                }
+            ],
+            "values": [
+                {
+                    "key": "Obj_arg1",
+                    "value_int": 248
+                }
+            ]
+        }]
+    },
     "StageData/OnimasuPlanetZone/OnimasuPlanetZoneMap.arc": {
         "Stage/jmp/Placement/Common/AreaObjInfo": [{
             "action": "AddRow",
@@ -877,6 +992,63 @@
                 }, {
                     "key": "CameraSetId",
                     "value_int": -1
+                }
+            ]
+        }]
+    },
+    "StageData/RainbowGlassPlanetZone/RainbowGlassPlanetZone.arc": {
+        "Stage/jmp/Placement/LayerB/ObjInfo": [{
+            "action": "EditRow",
+            "query": [
+                {
+                    "key": "name",
+                    "value_str": "Kanina"
+                },
+                {
+                    "key": "l_id",
+                    "value_int": 38
+                }
+            ],
+            "values": [
+                {
+                    "key": "Obj_arg1",
+                    "value_int": 251
+                }
+            ]
+        }, {
+            "action": "EditRow",
+            "query": [
+                {
+                    "key": "name",
+                    "value_str": "Kanina"
+                },
+                {
+                    "key": "l_id",
+                    "value_int": 39
+                }
+            ],
+            "values": [
+                {
+                    "key": "Obj_arg1",
+                    "value_int": 250
+                }
+            ]
+        }, {
+            "action": "EditRow",
+            "query": [
+                {
+                    "key": "name",
+                    "value_str": "Kanina"
+                },
+                {
+                    "key": "l_id",
+                    "value_int": 40
+                }
+            ],
+            "values": [
+                {
+                    "key": "Obj_arg1",
+                    "value_int": 249
                 }
             ]
         }]
