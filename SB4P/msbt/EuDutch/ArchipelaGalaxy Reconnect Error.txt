@@ -1,3 +1,3 @@
-Connection to the ArchipelaGalaxy
-client has been lost.
-Please reconnect.
+Verbinding met de ArchipelaGalaxy
+client is verbroken.
+maak opnieuw verbinding.
