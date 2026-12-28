@@ -842,7 +842,7 @@
             ]
         }]
     },
-    "StageData/SurvivalKaninaZone/SurvivalKaninaZone.arc": {
+    "StageData/SurvivalKaninaZone/SurvivalKaninaZoneMap.arc": {
         "Stage/jmp/Placement/Common/ObjInfo": [{
             "action": "EditRow",
             "query": [
@@ -1016,7 +1016,7 @@
             ]
         }]
     },
-    "StageData/RainbowGlassPlanetZone/RainbowGlassPlanetZone.arc": {
+    "StageData/RainbowGlassPlanetZone/RainbowGlassPlanetZoneMap.arc": {
         "Stage/jmp/Placement/LayerB/ObjInfo": [{
             "action": "EditRow",
             "query": [
