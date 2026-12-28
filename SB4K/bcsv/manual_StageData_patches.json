@@ -1,4 +1,24 @@
 {
+    "StageData/AbekobeGalaxy/AbekobeGalaxyMap.arc": {
+        "Stage/jmp/Placement/Common/ObjInfo": [{
+            "action": "EditRow",
+            "query": [
+                {
+                    "key": "name",
+                    "value_str": "EarthenPipe"
+                }, {
+                    "key": "l_id",
+                    "value_int": 4
+                }
+            ],
+            "values": [
+                {
+                    "key": "Obj_arg3",
+                    "value_int": 1
+                }
+            ]
+        }]
+    },
     "StageData/BigGalaxy/BigGalaxyMap.arc": {
         "Stage/jmp/Placement/Common/AreaObjInfo": [{
             "action": "AddRow",
