@@ -6,12 +6,12 @@
     }, {
         "path": "ObjectData/SuperSpinDriverEmpty.arc"
     }, {
-        "path": "CustomCode/CustomCode_SB4E.bin"
+        "path": "CustomCode/CustomCode_SB4K.bin"
     }, {
         "path": "SaveGame/GameData.bin"
     }, {
         "path": "SaveGame/banner.bin"
     }, {
-        "path": "LayoutData/APNotificationLayout.arc"
+        "path": "LayoutData/APNotification.arc"
     }
 ]

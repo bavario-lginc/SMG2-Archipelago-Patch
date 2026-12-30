@@ -12,6 +12,6 @@
     }, {
         "path": "SaveGame/banner.bin"
     }, {
-        "path": "LayoutData/APNotificationLayout.arc"
+        "path": "LayoutData/APNotification.arc"
     }
 ]
