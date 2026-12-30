@@ -286,6 +286,25 @@
                 ],
                 "values": [
                     {
+                        "key": "Obj_arg0",
+                        "value_int": 0
+                    }
+                ]
+            },
+            {
+                "action": "EditRow",
+                "query": [
+                    {
+                        "key": "name",
+                        "value_str": "TicoFatCoin"
+                    },
+                    {
+                        "key": "l_id",
+                        "value_int": 315
+                    }
+                ],
+                "values": [
+                    {
                         "key": "SW_AWAKE",
                         "value_int": 1032
                     }
@@ -608,6 +627,25 @@
     },
     "StageData/AncientExcavationGalaxy/AncientExcavationGalaxyMap.arc": {
         "Stage/jmp/Placement/LayerA/ObjInfo": [
+            {
+                "action": "EditRow",
+                "query": [
+                    {
+                        "key": "name",
+                        "value_str": "TicoFatCoin"
+                    },
+                    {
+                        "key": "l_id",
+                        "value_int": 10
+                    }
+                ],
+                "values": [
+                    {
+                        "key": "Obj_arg0",
+                        "value_int": 1
+                    }
+                ]
+            },
             {
                 "action": "EditRow",
                 "query": [
@@ -2833,6 +2871,25 @@
                 ],
                 "values": [
                     {
+                        "key": "Obj_arg0",
+                        "value_int": 2
+                    }
+                ]
+            },
+            {
+                "action": "EditRow",
+                "query": [
+                    {
+                        "key": "name",
+                        "value_str": "TicoFatCoin"
+                    },
+                    {
+                        "key": "l_id",
+                        "value_int": 8
+                    }
+                ],
+                "values": [
+                    {
                         "key": "SW_AWAKE",
                         "value_int": 1032
                     }
@@ -4112,6 +4169,25 @@
                 ],
                 "values": [
                     {
+                        "key": "Obj_arg0",
+                        "value_int": 3
+                    }
+                ]
+            },
+            {
+                "action": "EditRow",
+                "query": [
+                    {
+                        "key": "name",
+                        "value_str": "TicoFatCoin"
+                    },
+                    {
+                        "key": "l_id",
+                        "value_int": 71
+                    }
+                ],
+                "values": [
+                    {
                         "key": "SW_AWAKE",
                         "value_int": 1032
                     }
@@ -4535,6 +4611,25 @@
     },
     "StageData/CloudGardenGalaxy/CloudGardenGalaxyMap.arc": {
         "Stage/jmp/Placement/LayerA/ObjInfo": [
+            {
+                "action": "EditRow",
+                "query": [
+                    {
+                        "key": "name",
+                        "value_str": "TicoFatCoin"
+                    },
+                    {
+                        "key": "l_id",
+                        "value_int": 13
+                    }
+                ],
+                "values": [
+                    {
+                        "key": "Obj_arg0",
+                        "value_int": 4
+                    }
+                ]
+            },
             {
                 "action": "EditRow",
                 "query": [
@@ -5263,6 +5358,25 @@
     },
     "StageData/BigWaterFallGalaxy/BigWaterFallGalaxyMap.arc": {
         "Stage/jmp/Placement/LayerA/ObjInfo": [
+            {
+                "action": "EditRow",
+                "query": [
+                    {
+                        "key": "name",
+                        "value_str": "TicoFatCoin"
+                    },
+                    {
+                        "key": "l_id",
+                        "value_int": 8
+                    }
+                ],
+                "values": [
+                    {
+                        "key": "Obj_arg0",
+                        "value_int": 5
+                    }
+                ]
+            },
             {
                 "action": "EditRow",
                 "query": [
@@ -7599,6 +7713,25 @@
             }
         ],
         "Stage/jmp/Placement/LayerA/ObjInfo": [
+            {
+                "action": "EditRow",
+                "query": [
+                    {
+                        "key": "name",
+                        "value_str": "TicoFatCoin"
+                    },
+                    {
+                        "key": "l_id",
+                        "value_int": 55
+                    }
+                ],
+                "values": [
+                    {
+                        "key": "Obj_arg0",
+                        "value_int": 6
+                    }
+                ]
+            },
             {
                 "action": "EditRow",
                 "query": [

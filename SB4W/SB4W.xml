@@ -12,7 +12,7 @@
         </section>
     </options>
     <patch id="SMG2AP" root="/SMG2AP">
-        <savegame external="SaveGame" clone="true"/>
+        <savegame external="SaveGame" clone="false"/>
 
         <folder external="LayoutData" disc="/LayoutData" create="true"/>
         <folder external="LocalizeData" disc="/LocalizeData" create="true"/>
