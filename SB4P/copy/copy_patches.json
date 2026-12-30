@@ -8,10 +8,6 @@
     }, {
         "path": "CustomCode/CustomCode_SB4P.bin"
     }, {
-        "path": "SaveGame/GameData.bin"
-    }, {
-        "path": "SaveGame/banner.bin"
-    }, {
         "path": "LayoutData/APNotification.arc"
     }
 ]
